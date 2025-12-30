@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Happy New Year Zoya ❤️</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body{
+      margin:0;
+      height:100vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      background:black;
+      color:gold;
+      font-family:Arial, sans-serif;
+      text-align:center;
+    }
+    h1{font-size:2.5rem;}
+    p{font-size:1.2rem;}
+  </style>
+</head>
+<body>
+  <div>
+    <h1>🎆 Happy New Year 2026 🎆</h1>
+    <p>Dear Zoya Aalian ❤️<br>This is a small gift made just for you.</p>
+  </div>
+</body>
+</html>
